@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <style>
+        .head {
+            background-color: rgb(0, 115, 255);
+            width: 100%;
+            height: 100px;
+            box-shadow: 0 0 12px;
+            color: white;
+            text-align: center;
+            font-size: 25px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .doctcard {
+            background-color: aliceblue;
+            height: 300px;
+            width: 450px;
+            box-shadow: 0 0 8px;
+            display: inline-block;
+            margin: 20px;
+            border-radius: 12px;
+            vertical-align: top;
+        }
+
+        .imageds {
+            height: 250px;
+            width: 100%;
+            box-shadow: 0 0 1px;
+        }
+
+        button {
+            background-color: rgb(0, 115, 255);
+            color: aliceblue;
+            border-radius: 12px;
+            font-size: 25px;
+            display: block;
+            margin: 8px auto;
+            padding: 6px 12px;
+            cursor: pointer;
+        }
+
+        img {
+            width: 100%;
+            height: 250px;
+            border-top-left-radius: 12px;
+            border-top-right-radius: 12px;
+        }
+
+        a {
+            text-decoration: none;
+        }
+
+        button:hover {
+            background-color: rgb(4, 255, 0);
+            color: black;
+        }
+
+        body {
+            background-color: #fff3e0;
+            margin: 0;
+            font-family: Arial, sans-serif;
+            text-align: center;
+        }
+
+        @media screen and (max-width: 768px) {
+            .doctcard {
+                width: 90%;
+                height: auto;
+                margin: 20px auto;
+            }
+
+            img {
+                height: auto;
+            }
+
+            button {
+                font-size: 20px;
+                padding: 4px 10px;
+            }
+
+            .head {
+                font-size: 20px;
+                height: auto;
+                padding: 20px 10px;
+            }
+        }
+
+        @media screen and (max-width: 480px) {
+            .head {
+                font-size: 18px;
+                padding: 15px 5px;
+            }
+
+            button {
+                font-size: 18px;
+                padding: 4px 8px;
+            }
+        }
+    </style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Choose Department</title>
+</head>
+<body>
+    <script>
+  const buttons = document.querySelectorAll(".doctcard button");
+  buttons.forEach(btn => {
+    btn.addEventListener("click", () => {
+      alert(`You selected ${btn.textContent}`);
+    });
+  });
+</script>
+<script src="hospital.js" defer></script>
+
+
+    <div class="head">
+        <h2>Choose Department (or) Specialist</h2>
+    </div>
+
+    <div class="doctcard">
+        <div class="imageds">
+            <img src="genralsu.png" alt="General Surgeon">
+        </div>
+        <a href="doctorsdetails.html"><button>General Surgeon</button></a>
+    </div>
+
+    <div class="doctcard">
+        <div class="imageds">
+            <img src="cardo.png" alt="Cardiologist">
+        </div>
+        <a href="doctorsdetails.html"><button>Cardiologist</button></a>
+    </div>
+
+    <div class="doctcard">
+        <div class="imageds">
+            <img src="perida.png" alt="Pediatrician">
+        </div>
+        <a href="doctorsdetails.html"><button>Pediatrician</button></a>
+    </div>
+
+    <div class="doctcard">
+        <div class="imageds">
+            <img src="gyno.png" alt="Gynecologist">
+        </div>
+        <a href="doctorsdetails.html"><button>Gynecologist</button></a>
+    </div>
+
+    <div class="doctcard">
+        <div class="imageds">
+            <img src="dermo.png" alt="Dermatologist">
+        </div>
+        <a href="doctorsdetails.html"><button>Dermatologist</button></a>
+    </div>
+
+    <div class="doctcard">
+        <div class="imageds">
+            <img src="neuro.png" alt="Neurologist">
+        </div>
+        <a href="doctorsdetails.html"><button>Neurologist</button></a>
+    </div>
+</body>
+</html>
