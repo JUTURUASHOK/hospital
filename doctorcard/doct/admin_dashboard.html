@@ -1,0 +1,28 @@
+<!doctype html>
+<html>
+<head><meta charset="utf-8"><title>Admin - Appointments</title></head>
+<body>
+  <h1>Appointments</h1>
+  <a href="/logout">Logout</a>
+  <table border="1" cellpadding="8">
+    <tr><th>ID</th><th>Name</th><th>Age</th><th>Contact</th><th>Department</th><th>Doctor</th><th>Date</th><th>Message</th><th>Action</th></tr>
+    {% for a in appointments %}
+    <tr>
+      <td>{{a.id}}</td>
+      <td>{{a.name}}</td>
+      <td>{{a.age}}</td>
+      <td>{{a.contact}}</td>
+      <td>{{a.department}}</td>
+      <td>{{a.doctor}}</td>
+      <td>{{a.date}}</td>
+      <td>{{a.message}}</td>
+      <td>
+        <form action="/appointment/delete/{{a.id}}" method="POST" style="display:inline">
+          <button type="submit" onclick="return confirm('Delete appointment?')">Delete</button>
+        </form>
+      </td>
+    </tr>
+    {% endfor %}
+  </table>
+</body>
+</html>

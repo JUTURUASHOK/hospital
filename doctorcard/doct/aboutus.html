@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>About Us - India Hospital</title>
+  <style>
+    body {
+      background-color: whitesmoke;
+      margin: 0;
+      font-family: Arial, sans-serif;
+    }
+
+    .head {
+      background-color: rgb(13, 153, 242);
+      width: 100%;
+      height: 200px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      padding: 0 20px;
+    }
+
+    .logo {
+      background-image: url('LogoHOPI.png');
+      background-size: cover;
+      background-position: center;
+      width: 38%;
+      height: 180px;
+    }
+
+    .nav {
+      width: 60%;
+      text-align: right;
+    }
+
+    .nav a {
+      color: white;
+      text-decoration: none;
+      margin: 0 15px;
+      font-size: 20px;
+    }
+
+    .nav a:hover {
+      color: rgb(191, 255, 127);
+    }
+
+    .mainimg {
+      background-image: url('mothos.png');
+      background-size: cover;
+      background-position: center;
+      width: 50%;
+      height: 710px;
+      display: inline-block;
+    }
+
+    .aboutus {
+      background-color: rgba(128, 128, 128, 0.475);
+      width: 45%;
+      height: 710px;
+      display: inline-block;
+      vertical-align: top;
+      padding: 20px;
+    }
+
+    h2 {
+      color: rgb(13, 153, 242);
+      margin-top: 20px;
+    }
+
+    p {
+      font-size: 18px;
+      padding: 4px;
+      line-height: 1.6;
+    }
+
+    .record, .record1 {
+      background-color: whitesmoke;
+      width: 100%;
+      padding: 20px;
+      border-top: 2px solid black;
+    }
+
+    .record h5, .record1 h5 {
+      font-size: 35px;
+      text-align: center;
+      color: rgb(13, 153, 242);
+      margin-bottom: 30px;
+    }
+
+    .r1, .r2, .r3, .r11, .r12, .r13,
+    .b1, .b2, .b3, .b4, .b5, .b6 {
+      background-color: aqua;
+      width: 30%;
+      height: 400px;
+      display: inline-block;
+      margin: 15px;
+      background-size: cover;
+      background-position: center;
+      border-radius: 12px;
+    }
+
+    .r11, .r12, .r13 {
+      height: 150px;
+    }
+
+    .footcontianer {
+      background-color: rgb(13, 153, 242);
+      color: white;
+      padding: 40px 20px;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+    }
+
+    .footer-section {
+      width: 30%;
+      margin-bottom: 20px;
+    }
+
+    .footer-section h3 {
+      margin-bottom: 10px;
+    }
+
+    .footer-section a {
+      color: white;
+      text-decoration: none;
+      display: block;
+      margin: 5px 0;
+    }
+
+    .footer-section a:hover {
+      text-decoration: underline;
+    }
+
+    @media screen and (max-width: 1024px) {
+      .mainimg, .aboutus {
+        width: 100%;
+        height: auto;
+        display: block;
+      }
+
+      .r1, .r2, .r3, .r11, .r12, .r13,
+      .b1, .b2, .b3, .b4, .b5, .b6 {
+        width: 45%;
+        margin: 10px auto;
+      }
+
+      .footer-section {
+        width: 45%;
+      }
+    }
+
+    @media screen and (max-width: 768px) {
+      .nav a {
+        font-size: 16px;
+        margin: 0 10px;
+      }
+
+      .r1, .r2, .r3, .r11, .r12, .r13,
+      .b1, .b2, .b3, .b4, .b5, .b6 {
+        width: 90%;
+      }
+
+      .footer-section {
+        width: 100%;
+      }
+    }
+  </style>
+</head>
+<body>
+  <script>
+  window.addEventListener("scroll", () => {
+    const aboutSection = document.querySelector(".aboutus");
+    if (window.scrollY > 200) {
+      aboutSection.style.backgroundColor = "#e0f7fa";
+    }
+  });
+</script>
+<script src="hospital.js" defer></script>
+
+
+  <div class="head">
+    <div class="logo"></div>
+    <div class="nav">
+      <a href="homepage.html">Home</a>
+      <a href="bookAppointment.html">Book Appointment</a>
+      <a href="doctorsdetails.html">Doctors</a>
+      <a href="depertment.html">Specialist</a>
+      <a href="loginpage.html">Login</a>
+    </div>
+  </div>
+
+  <main>
+    <div class="mainimg"></div>
+    <div class="aboutus">
+      <h2>About Us</h2>
+      <p>The Best Medical Service of Lucknow City. Check Our All Features.</p>
+      <p>India Hospital has a proud tradition of care. For many years, we’ve served the people of Lucknow and beyond. Located on the banks of the Gomti River, we provide healthcare to both residents and visitors year-round.</p>
+      <h2>Vision</h2>
+      <p>To provide each patient with world-class care, exceptional service, and compassion we would want for our loved ones. To lead the evolution of healthcare and help every community member live a better, healthier life.</p>
+      <h2>Mission</h2>
+      <p>To provide quality health services and facilities for the community, promote wellness, relieve suffering, and restore health swiftly, safely, and humanely—at the highest value for all concerned.</p>
+    </div>
+
+    <div class="record">
+      <h5>Our Achievements</h5>
+      <div class="r1" style="background-image: url('r2f.png');"></div>
+      <div class="r2" style="background-image: url('r3.png');"></div>
+      <div class="r3" style="background-image: url('r4.png');"></div>
+      <div class="r11"></div>
+      <div class="r12"></div>
+      <div class="r13"></div>
+    </div>
+
+    <div class="record1">
+      <h5>Our Facilities</h5>
+      <div class="b1" style="background-image: url('b1.png');"></div>
+      <div class="b2" style="background-image: url('b2.png');"></div>
+      <div class="b3" style="background-image: url('b3.png');"></div>
+      <div class="b4" style="background-image: url('b4.png');"></div>
+      <div class="b5" style="background-image: url('b5.png');"></div>
+      <div class="b6" style="background-image: url('r4.png');"></div>
+    </div>
+  </main>
+
+  <footer>
+    <div class="footcontianer">
+      <div class="footer-section">
+        <h3>Quick Links</h3>
+        <a href="homepage.html">Home</a>
+        <a href="bookAppointment.html">Book Appointment</a>
+        <a href="doctorsdetails.html">Doctors</a>
+        <a href="depertment.html">Specialist</a>
+        <a href="loginpage.html">Login</a>
+      </div>
+      <div class="footer-section">
+        <h3>Contact Us</h3>
+        <p>📍 India Hospital, Gomti Nagar, Lucknow, UP - 226010</p>
+        <p>📞 +91 9456781234</p>
+        <p>📞 +91 9988776655</p>
+        <p>📧 info@indiahospital.com</p>
+      </div>
+      <div class="footer-section">
+        <h3>Opening Hours</h3>
+        <p>🕒 Monday - Saturday: 8:00 AM - 8:00 PM</p>
+        <p>🕒 Sunday: 9:00 AM - 2:00 PM</p>
+        <p>Emergency Services: 24/7</p>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

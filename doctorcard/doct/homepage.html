@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Online Appointment Booking Website</title>
+    <style>
+    .head{
+    background-color: rgb(13,153,242);
+    width: 100%;
+    height: 200px;
+
+ }
+ .logo{
+    background-color: black;
+    width: 38%;
+    height: 200px;
+    background-image: url(LogoHOPI.png);
+    background-size: cover;
+    display: inline-block;
+ }
+ .nav{
+    background-color: black;
+    width: 60%;
+    height: 200px;
+    margin-left: 10px;
+    display : inline-block;
+ }
+ a{
+    width: 30px;
+    color: white;
+    text-decoration: none;
+    text-align: center;
+    position: relative;
+    top: -90px;
+    margin-left: 37px;
+    font-size: 30px;
+ }
+ a:hover{
+    color: rgb(191, 255, 127);
+    text-decoration: none;
+ }
+
+    .main {
+        background: url('oprations.png') no-repeat center center/cover;
+        height: 750px;
+        margin-top: 45px;
+    }
+
+    .records {
+        background: url('r8.png') no-repeat center center/cover;
+        height: 650px;
+        padding: 20px;
+        text-align: center;
+
+    }
+
+    .records h1 {
+        color: whitesmoke;
+        font-size: 32px;
+        margin-bottom: 30px;
+    }
+
+    .recod {
+        width: 120px;
+        height: 110px;
+        display: inline-block;
+        padding: 85px 20px;
+        margin: 25px 12px;
+        background-color: rgba(255, 255, 255, 0.7);
+        border-radius: 10px;
+    }
+
+    h5 {
+        color: black;
+        font-size: 20px;
+        text-align: center;
+        margin: 0;
+    }
+
+    .foot {
+        background-color: rgb(33, 150, 243);
+        width: 100%;
+        height: 150px;
+        text-align: center;
+        padding-top: 30px;
+        margin-top: 50px;
+    }
+
+    .foot h2 {
+        color: white;
+        font-size: 24px;
+        text-shadow: 0 0 3px black;
+        margin-bottom: 10px;
+      }   
+
+    .foot p {
+        color: white;
+        font-size: 16px;
+        margin: 0;
+    }
+    a:visited{
+        color: white;
+    }
+    a:hover{
+        color: rgb(6, 247, 54);
+    }
+    a:active{
+        color: rgba(255, 0, 0, 0.54);
+    }
+
+
+
+    @media screen and (max-width: 768px) {
+        nav a {
+            display: block;
+            margin: 10px 0;
+            font-size: 18px;
+        }
+
+        .recod {
+            width: 80%;
+            padding: 40px 10px;
+            margin: 10px auto;
+        }
+
+        h1, .records h1 {
+            font-size: 28px;
+        }
+
+        .foot h2 {
+            font-size: 20px;
+        }
+    }
+
+</style>
+</head>
+<script>
+  window.onload = function() {
+    alert("Welcome to CityCare Hospital!");
+  };
+</script>
+<script src="hospital.js" defer></script>
+
+<body>
+   <div class="head">
+        <head>
+            <div class="logo">
+                
+
+
+            </div>
+              <a href="depertment.html">Specialist</a>
+                <a href="doctorsdetails.html">Doctors</a>
+                <a href="bookAppointment.html">Book Appointment</a>
+                 <a href="loginpage.html">Login</a>
+                <a href="aboutus.html">About Us</a>
+
+        
+        </head>
+
+        <main>
+             <div class="main"></div>
+        </main>
+           <div class="records">
+             <h1>Mother Hospital Records</h1>
+            <div class="recod"><h5>150+<br>Heart Treatments</h5></div>
+            <div class="recod"><h5>188+<br>Kidney Treatments</h5></div>
+            <div class="recod"><h5>120+<br>Eye Treatments</h5></div>
+        </div>
+
+        <footer class="foot">
+            <h2>Thank you for visiting Mother Multispeciality Hospital</h2>
+            <p>&copy; 2025 Mother Multispeciality Hospital. All rights reserved.</p>
+        </footer>
+    </div>
+</body>
+</html>
