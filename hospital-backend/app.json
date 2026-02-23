@@ -1,0 +1,9 @@
+{
+  "name": "Hospital Appointment System",
+  "description": "A complete hospital appointment booking system",
+  "repository": "https://github.com/yourusername/hospital-appointment",
+  "keywords": ["hospital", "appointments", "healthcare"],
+  "engines": {
+    "node": "18.x"
+  }
+}
